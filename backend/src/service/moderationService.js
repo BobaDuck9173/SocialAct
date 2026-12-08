@@ -75,16 +75,16 @@ export const checkContentSafety = async (text, type = 'POST') => {
 
     // --- LỚP 2: GEMINI AI (Xử lý ngữ cảnh) ---
     const MODEL_PRIORITY = [
-        "gemini-2.5-flash",      // Ưu tiên 1: Mới nhất, xịn nhất
-        "gemini-2.5-flash-lite",      // Ưu tiên 2: Ổn định
-        "gemini-2.0-flash",       // Ưu tiên 3: "Trâu bò" nhất, ít khi quá tải
-        "gemini-2.0-flash-exp",       // Ưu tiên 3: "Trâu bò" nhất, ít khi quá tải
-        "gemini-2.0-flash-lite",       // Ưu tiên 3: "Trâu bò" nhất, ít khi quá tải
+        "gemini-3.5-flash",      // Ưu tiên 1: Mới nhất, xịn nhất
+        "gemini-3.5-flash-lite",      // Ưu tiên 2: Ổn định
+        "gemini-3.0-flash",       // Ưu tiên 3: "Trâu bò" nhất, ít khi quá tải
+        "gemini-3.0-flash-exp",       // Ưu tiên 3: "Trâu bò" nhất, ít khi quá tải
+        "gemini-3.0-flash-lite",       // Ưu tiên 3: "Trâu bò" nhất, ít khi quá tải
 
 
     ];
     console.log("api key: ", process.env.GEMINI_API_KEY);
-    // Dùng model gemini-2.5-pro cho nhanh và rẻ (miễn phí)
+    // Dùng model gemini-3.5-pro cho nhanh và rẻ (miễn phí)
 
     const CORE_VIOLATIONS = `
     HÃY SOI KỸ CÁC VI PHẠM SAU (Ưu tiên hàng đầu):
